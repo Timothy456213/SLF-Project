@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/callback", "destination": "/api/auth?a=callback" },
+    { "source": "/(leadership|branches|dispatch|profile|legal|terms|privacy)", "destination": "/index.html" }
+  ]
+}
